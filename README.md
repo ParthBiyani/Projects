@@ -50,6 +50,9 @@ This version is split into two distinct pages to offer both a high-level summary
 
 This second iteration consolidates the dashboard into a **single, focused page** for maximum efficiency, giving users the most critical market insights at a glance.
 
+**Dashboard Preview:**
+![Data Jobs Dashboard v2.0](/images/Version2_Dashboard_Overview.gif)
+
 The single page acts as a concise mission control, showcasing key performance indicators such as **Job Count, Skills Per Job, Median Yearly Salary, and Median Hourly Salary**. Users can also quickly analyze **Skill Popularity** (by job percent or count) and compare **Salaries across different Job Titles**, all within one streamlined view.
 
 ---
